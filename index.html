@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="fr" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guide Handicap &amp; Inclusion - Clubs d'Échecs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+        body {
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Palette de couleurs */
+        :root {
+            --primary: #4385f6;
+            --primary-light: #dbeafe;
+            --accent-orange: #f97316;
+            --orange-light: #ffedd5;
+            --accent-yellow: #f0cc02;
+            --yellow-light: #fef9c3;
+        }
+
+        .color-primary { color: var(--primary); }
+        .color-accent-orange { color: var(--accent-orange); }
+        .color-accent-yellow { color: var(--accent-yellow); }
+        
+        .bg-primary { background-color: var(--primary); }
+        .bg-primary-light { background-color: var(--primary-light); }
+        .bg-orange-light { background-color: var(--orange-light); }
+        .bg-yellow-light { background-color: var(--yellow-light); }
+        
+        .border-primary { border-color: var(--primary); }
+        .border-accent-orange { border-color: var(--accent-orange); }
+        .border-accent-yellow { border-color: var(--accent-yellow); }
+
+        /* Couleur principale header */
+        .gradient-main {
+            background: #4385f6;
+        }
+
+        /* Container principal */
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Effet hover sur les cartes */
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        /* Style des listes à puces personnalisées */
+        .custom-bullets li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .custom-bullets li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent-orange);
+            font-weight: bold;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-container {
+                padding: 0 1rem;
+            }
+        }
+
+        /* Animation d'entrée */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        section, .card-hover {
+            animation: fadeInUp 0.6s ease-out;
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="bg-gray-50 h-full overflow-auto">
+  <div class="min-h-full w-full"><header class="gradient-main text-white p-8 shadow-xl mb-10">
+    <div class="main-container !pb-0 !pt-0 flex flex-col md:flex-row items-center justify-between">
+     <div class="flex items-center gap-4">
+      <div class="bg-white/20 p-3 rounded-full backdrop-blur-sm"><i class="fa-solid fa-chess text-4xl color-accent-yellow"></i>
+      </div>
+      <div>
+       <h1 class="text-3xl md:text-4xl font-extrabold uppercase tracking-tight">Guide Handicap &amp; Inclusion</h1>
+       <p class="text-blue-100 text-lg font-medium">Pour les Clubs d'échecs</p>
+      </div>
+     </div><div class="mt-4 md:mt-0 text-right hidden md:block border-l-2 border-white/30 pl-6">
+      <p class="font-bold text-lg">Commission Handicap du 74</p>
+      <p class="text-sm text-blue-100">Agir ensemble pour l'inclusion</p>
+     </div>
+    </div>
+   </header>
+   <main class="main-container"><section class="bg-gradient-to-r from-blue-50 to-orange-50 rounded-2xl p-8 shadow-lg mb-12 border-t-4 border-accent-yellow">
+     <div class="flex items-start gap-4">
+      <div class="bg-primary text-white p-2 rounded-full shrink-0"><i class="fa-solid fa-hands-holding-circle text-lg"></i>
+      </div>
+      <div>
+       <h2 class="text-2xl font-bold mb-4 text-slate-800">Guide d'inclusion</h2>
+       <p class="text-base text-slate-700 leading-relaxed">Les échecs sont un jeu universel qui va au-delà des barrières physiques, sensorielles et cognitives. Ce guide pratique vise à promouvoir l'inclusion de tous les joueurs, quel que soit leur handicap, en proposant des adaptations concrètes et des bonnes pratiques pour rendre les échecs accessibles à tous.</p>
+      </div>
+     </div>
+    </section><section class="bg-white rounded-2xl p-8 shadow-lg border-t-4 border-accent-yellow mb-12">
+     <h2 class="text-2xl font-bold mb-6 text-slate-800 flex items-center gap-3"><i class="fa-solid fa-bullseye color-accent-orange"></i> Objectifs du guide</h2>
+     <div class="flex flex-col md:flex-row gap-8 items-center">
+      <div class="flex-1">
+       <p class="text-base text-slate-600 mb-6 leading-relaxed">Ce guide a pour vocation d'aider les clubs à :</p>
+       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="flex items-start gap-3 bg-primary-light p-4 rounded-xl border-l-4 border-primary shadow-sm"><i class="fa-solid fa-users-viewfinder color-primary mt-1 shrink-0 text-xl"></i> <span class="font-semibold text-slate-700 text-base">Mieux comprendre les différents types de handicap</span>
+        </div>
+        <div class="flex items-start gap-3 bg-primary-light p-4 rounded-xl border-l-4 border-accent-orange shadow-sm"><i class="fa-solid fa-door-open color-accent-orange mt-1 shrink-0 text-xl"></i> <span class="font-semibold text-slate-700 text-base">Accueillir et inclure durablement des personnes en situation de handicap</span>
+        </div>
+        <div class="flex items-start gap-3 bg-primary-light p-4 rounded-xl border-l-4 border-accent-yellow shadow-sm"><i class="fa-solid fa-puzzle-piece color-accent-yellow mt-1 shrink-0 text-xl"></i> <span class="font-semibold text-slate-700 text-base">Adapter leurs pratiques (accueil, animation, compétitions...)</span>
+        </div>
+        <div class="flex items-start gap-3 bg-primary-light p-4 rounded-xl border-l-4 border-primary shadow-sm"><i class="fa-solid fa-map-location-dot color-primary mt-1 shrink-0 text-xl"></i> <span class="font-semibold text-slate-700 text-base">Identifier les interlocuteurs et ressources utiles</span>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><div class="flex items-center gap-3 mb-6">
+     <div class="h-10 w-2 bg-accent-orange rounded-full"></div>
+     <h2 class="text-2xl font-bold text-slate-800">Comprendre le handicap</h2>
+    </div>
+    <p class="text-slate-600 mb-8 max-w-4xl bg-white p-4 rounded-xl border-l-4 border-gray-300 shadow-sm text-sm md:text-base"><em>"Le handicap recouvre toute limitation d'activité ou restriction de participation à la vie en société subie dans son environnement par une personne..."</em> <br><strong class="color-primary">Rappel : Le handicap n'est pas toujours visible (handicaps psychiques, cognitifs, maladies chroniques...).</strong></p>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16"><div class="bg-white p-6 rounded-2xl shadow-lg card-hover transition duration-300"><i class="fa-solid fa-wheelchair text-4xl color-primary mb-4"></i>
+      <h3 class="text-lg font-bold mb-2 text-slate-800">Moteur</h3>
+      <p class="text-sm text-slate-600 mb-3">Difficultés de déplacement, de manipulation, fatigabilité ou coordination.</p>
+      <div class="text-sm bg-primary-light p-3 rounded-lg text-slate-700 font-medium"><strong>Adaptations :</strong> Accessibilité des locaux, espace de jeu suffisant, aide pour l'horloge/les pièces.
+      </div>
+     </div><div class="bg-white p-6 rounded-2xl shadow-lg card-hover transition duration-300"><i class="fa-solid fa-eye-slash text-4xl color-accent-orange mb-4"></i>
+      <h3 class="text-lg font-bold mb-2 text-slate-800">Visuel</h3>
+      <p class="text-sm text-slate-600 mb-3">Malvoyance ou cécité partielle ou totale.</p>
+      <div class="text-sm bg-orange-light p-3 rounded-lg text-slate-700 font-medium"><strong>Adaptations :</strong> Échiquier en relief (pièces fixées), pendule parlante, annonce orale des coups.
+      </div>
+     </div><div class="bg-white p-6 rounded-2xl shadow-lg card-hover transition duration-300"><i class="fa-solid fa-ear-deaf text-4xl color-primary mb-4"></i>
+      <h3 class="text-lg font-bold mb-2 text-slate-800">Auditif</h3>
+      <p class="text-sm text-slate-600 mb-3">Surdité ou malentendance (impact sur la communication verbale).</p>
+      <div class="text-sm bg-primary-light p-3 rounded-lg text-slate-700 font-medium"><strong>Adaptations :</strong> Supports visuels, consignes écrites, bien articuler et faire face.
+      </div>
+     </div><div class="bg-white p-6 rounded-2xl shadow-lg card-hover transition duration-300"><i class="fa-solid fa-brain text-4xl color-accent-yellow mb-4"></i>
+      <h3 class="text-lg font-bold mb-2 text-slate-800">Mental / Cognitif (TND)</h3>
+      <p class="text-sm text-slate-600 mb-3">Autisme (TSA), troubles DYS, TDAH, troubles de l'apprentissage ou de la compréhension.</p>
+      <div class="text-sm bg-yellow-light p-3 rounded-lg text-slate-700 font-medium"><strong>Adaptations :</strong> Routine stable, environnement calme, consignes courtes et séquencées.
+      </div>
+     </div>
+    </div><div class="flex items-center gap-3 mb-6">
+     <div class="h-10 w-2 bg-accent-orange rounded-full"></div>
+     <h2 class="text-2xl font-bold text-slate-800">Accueillir et inclure</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8 mb-16"><div class="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-primary">
+      <div class="flex items-center gap-3 mb-4">
+       <div class="bg-primary-light p-2 rounded-full">
+        <i class="fa-solid fa-hand-holding-heart text-xl color-primary"></i>
+       </div>
+       <h3 class="font-bold text-lg text-slate-800">Principes fondamentaux</h3>
+      </div>
+      <ul class="custom-bullets text-slate-700 text-base">
+       <li>Accueillir sans préjugés.</li>
+       <li>Échanger avec la personne sur ses besoins et ses forces.</li>
+       <li>Ne pas surprotéger : favoriser l'autonomie et la responsabilité.</li>
+       <li>Adapter l'activité, pas la personne.</li>
+       <li>Désigner un référent clair au sein du club.</li>
+      </ul>
+     </div><div class="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-accent-orange">
+      <div class="flex items-center gap-3 mb-4">
+       <div class="bg-orange-light p-2 rounded-full">
+        <i class="fa-solid fa-handshake-simple text-xl color-accent-orange"></i>
+       </div>
+       <h3 class="font-bold text-lg text-slate-800">Premier contact</h3>
+      </div>
+      <ul class="custom-bullets text-slate-700 text-base">
+       <li>Rendre les locaux accessibles (signalétique, sanitaires, rampes).</li>
+       <li>Prévoir un temps d'essai gratuit pour l'acclimatation.</li>
+       <li>Présenter le planning des activités de manière claire (visuel si possible).</li>
+       <li>Impliquer l'accompagnant s'il y en a un (AESH, éducateur...).</li>
+      </ul>
+     </div><div class="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-accent-yellow">
+      <div class="flex items-center gap-3 mb-4">
+       <div class="bg-yellow-light p-2 rounded-full">
+        <i class="fa-solid fa-comments text-xl color-accent-yellow"></i>
+       </div>
+       <h3 class="font-bold text-lg text-slate-800">Communication</h3>
+      </div>
+      <ul class="custom-bullets text-slate-700 text-base">
+       <li>Utiliser un langage simple et direct.</li>
+       <li>Éviter les termes techniques ou ambigus.</li>
+       <li>Parler directement à la personne, et non à son accompagnant.</li>
+       <li>Être patient et laisser le temps de la réponse.</li>
+       <li>Respecter les préférences de communication (verbale, écrite, gestuelle).</li>
+      </ul>
+     </div>
+    </div><div class="bg-white rounded-2xl shadow-lg overflow-hidden mb-16">
+     <div class="p-6 gradient-main text-white">
+      <h2 class="text-2xl font-bold flex items-center gap-3"><i class="fa-solid fa-chess-board color-accent-yellow"></i> Adapter la pratique échiquéenne</h2>
+     </div>
+     <div class="p-8 grid md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-gray-200"><div class="px-4">
+       <h3 class="font-bold text-lg text-slate-800 mb-3 flex items-center gap-2 color-primary"><i class="fa-solid fa-chalkboard-user"></i> Pédagogie &amp; Cours</h3>
+       <ul class="text-base space-y-2 text-slate-600 list-disc ml-4 marker:text-orange-500">
+        <li>Privilégier les exercices courts et un seul objectif par séance.</li>
+        <li>Utiliser un échiquier mural ou numérique à fort contraste.</li>
+        <li>Miser sur le jeu libre et la résolution de problèmes simples.</li>
+        <li>Utiliser des histoires ou des métaphores pour expliquer les règles (pour les TSA/TND).</li>
+       </ul>
+      </div><div class="px-4 pt-6 md:pt-0">
+       <h3 class="font-bold text-lg text-slate-800 mb-3 flex items-center gap-2 color-accent-orange"><i class="fa-solid fa-screwdriver-wrench"></i> Matériel Adapté</h3>
+       <ul class="text-base space-y-2 text-slate-600 list-disc ml-4 marker:text-orange-500">
+        <li>Échiquiers magnétiques ou à chevilles pour éviter les pièces tombées.</li>
+        <li>Pièces plus grandes et légères pour les difficultés motrices.</li>
+        <li>Utiliser des aides visuelles pour les règles du jeu.</li>
+        <li>Si besoin, utiliser des pendules électroniques avec fonction vocale.</li>
+       </ul>
+      </div><div class="px-4 pt-6 md:pt-0">
+       <h3 class="font-bold text-lg text-slate-800 mb-3 flex items-center gap-2 color-accent-yellow"><i class="fa-solid fa-trophy"></i> Compétition &amp; Tournois</h3>
+       <ul class="text-base space-y-2 text-slate-600 list-disc ml-4 marker:text-orange-500">
+        <li>Proposer des tournois internes pour débuter en douceur.</li>
+        <li>Aménager la cadence de jeu (temps supplémentaire accordé).</li>
+        <li>Assurer un arbitre ou un accompagnateur formé.</li>
+        <li>Informer les adversaires (avec accord) des adaptations mises en place.</li>
+       </ul>
+      </div>
+     </div>
+    </div><div class="grid md:grid-cols-2 gap-8 mb-12"><div class="bg-primary-light rounded-2xl p-8 shadow-lg border-t-8 border-primary relative overflow-hidden card-hover">
+      <h2 class="text-xl font-bold mb-4 flex items-center gap-2 color-primary"><i class="fa-solid fa-graduation-cap"></i> Former et Sensibiliser</h2>
+      <div class="space-y-4">
+       <p class="text-base text-slate-700">La formation des encadrants est la clé de la réussite de l'inclusion. Cela permet de :</p>
+       <ul class="text-base space-y-1 text-slate-700 list-disc ml-5 marker:text-primary">
+        <li>Gagner en assurance face à l'inconnu.</li>
+        <li>Mieux anticiper les besoins et adapter les activités.</li>
+        <li>Créer une culture d'ouverture dans le club.</li>
+       </ul>
+       <p class="text-sm italic color-accent-orange">Rapprochez-vous de votre comité pour les formations spécifiques sur le handicap.</p>
+      </div>
+     </div><div class="bg-white rounded-2xl p-8 shadow-lg border-t-4 border-accent-orange">
+      <h2 class="text-xl font-bold mb-4 flex items-center gap-2 color-accent-orange"><i class="fa-solid fa-address-book"></i> Partenaires et contacts utiles</h2>
+      <div class="mb-4 bg-yellow-50 p-4 rounded-xl border border-yellow-100 shadow-sm">
+       <h4 class="font-bold text-slate-800 mb-2 border-b border-yellow-200 pb-1 flex items-center gap-2 color-accent-yellow"><i class="fa-solid fa-building"></i> Vos Interlocuteurs locaux</h4>
+       <div class="text-base text-slate-600">
+        <p class="flex items-center"><i class="fa-solid fa-envelope w-5 mr-2 text-orange-500"></i> <a href="mailto:handicap@cdje74.fr" class="color-accent-orange font-semibold hover:underline">handicap@cdje74.fr</a></p>
+       </div>
+      </div>
+      <h4 class="font-bold text-slate-800 mb-2 text-base">Organisations spécialisées :</h4>
+      <div class="flex flex-wrap gap-2"><span class="px-3 py-1 bg-white rounded-full text-sm font-semibold text-slate-600 border border-slate-200 shadow-sm">Commission Santé Social Handicap de la FFE</span> <span class="px-3 py-1 bg-white rounded-full text-sm font-semibold text-slate-600 border border-slate-200 shadow-sm">test</span> <span class="px-3 py-1 bg-white rounded-full text-sm font-semibold text-slate-600 border border-slate-200 shadow-sm">Associations TSA</span> <span class="px-3 py-1 bg-white rounded-full text-sm font-semibold text-slate-600 border border-slate-200 shadow-sm">Clubs inclusifs voisins</span>
+      </div>
+     </div>
+    </div><section class="mt-12 text-center py-8 px-4 bg-primary rounded-xl shadow-xl text-white">
+     <h3 class="text-xl font-bold mb-3">L'inclusion est un enrichissement mutuel.</h3>
+     <p class="text-base font-light text-blue-100">Chaque joueur, quelles que soient ses différences, apporte une valeur au club.</p>
+    </section>
+   </main>
+  </div>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9af74a56059e406b',t:'MTc2NTk4MzYyOS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
